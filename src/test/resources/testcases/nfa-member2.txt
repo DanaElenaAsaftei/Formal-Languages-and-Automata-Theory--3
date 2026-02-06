@@ -1,0 +1,20 @@
+/*
+    Specify an NFA with exactly four states that recognizes the following language 
+    over binary strings: 
+    L={ w | the symbol that appears three positions before the end of w is 1} 
+*/
+
+states = {q0, q1, q2, q3}
+transitions = {
+    (q0, 0, q0),
+    (q0, 1, q1),
+    (q1, $, q0),
+    (q1, 0, q2),
+    (q1, 1, q2),
+    (q2, 0, q3),
+    (q2, 1, q3)
+}
+ini = q0
+finals = {q3}
+
+/*Write your full name here: Gerard Roman Regadera*/
